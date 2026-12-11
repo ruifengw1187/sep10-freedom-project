@@ -30,17 +30,25 @@ Animation is the art of making static images look like they are moving. You draw
  * Scroll again to find the necessary resources.
  * Found this website called ["6 types of equipment needed for your animation studio"](https://www.deedeestudio.net/en/post/types-equipment-needed-animation-studio).
    * One tool used is a stylus pen, it's a pen that's used on a tablet to draw your imagination.
-   * Better then drawing on paper because of all the pencil marks and eraser crumbs, also just more convienent.
+   * Better than drawing on paper because of all the pencil marks and eraser crumbs, also just more convenient.
    * Ipad or a dedicated device made purely for drawing (Like the one I saw on the ads but gen forgot what it was called.)
   * Also found another website for requirements on your device and whatnot called ["System requirements for PC and MAC - Recommendation Guide; 2026-2027:"](https://www.inn.no/studier/vare-studier/bachelor-i-spillkunst-og-animasjon/systemkrav/system-requirements)
      * GPU is crucial for complex scenes and time rendering. If you're serious about 3D work, aim at at least an RTX 4070/5070
      * A minimum of 16 GB is required but 32 is highly recommended for 3D and heavy workloads
      * CPU is important for speeding up rendering and simulations.
-     * Can't forget about storage, at least 1 TB cuz those files finna eat em all up.
+     * Can't forget about storage, at least 1 TB cuz those files are heavy
+<img width="597" height="335" alt="images" src="https://github.com/user-attachments/assets/cc78561d-ab27-474d-88ff-67d09e0e2c16" />
+   
  
 ## Part B: possible future technology
 * I searched up "future technology for animation" and I skimmed the sources until I found a few promising ones.
   * Found this website called ["The Future of Animation: What to Expect in the Next 5 Years"](https://studioimageworks.com/future-of-animation-the-next-5-years/)
-  * The website talks about how AI driven animations are taking the world by storm and how it's making animating easier. From meticulous hands drawn to a prompt, AI could potentially save animators tons of time and resources. Allowing animators to divert their attention elsewhere if needed.
+  * The website talks about how human-AI driven animations are taking the world by storm and how it's making animating easier. From meticulous hands drawn to a prompt, AI could potentially save animators tons of time and resources. Allowing animators to divert their attention elsewhere if needed.
   * VR (Virtual reality, AR (Augmented reality), MR (Mixed reality) have become increasingly demanding over the years and have now beginning to be integrated in animations where your choices can affect the whole plot.
+* Just an idea but what if there were glasses that could show you how to draw certain complex scenes without needing a reference.
+  * The glasses could show real time 3D ghosted models onto your drawing surface.
+  * Scenes with complex perspectives and lighting could be locked into your paper.
+  * And pair that with AI assistance, it could be tuff.
+  * 
+  <img width="738" height="384" alt="images" src="https://github.com/user-attachments/assets/47a2c02e-16b0-498d-b3cb-7b47a1b7877a" />
  
