@@ -7,6 +7,9 @@ I brain stormed Part B by going on Google and searching. Of course I didn't indi
 ### Engineering Design Process
 I am currently in the process of putting together my website. After researching the future of animation, I defined my goal : to start preparing my website and begin to input information in the website. Right now things are good and I have all of the stuff I need to get the website up and running. 
 
+### Skills
+I have learned a lot of skills ever since taking on this project. One thing I learned that t
+
 [Previous](entry02.md) | [Next](entry04.md)
 
 [Home](../README.md)
