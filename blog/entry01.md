@@ -9,7 +9,7 @@ I am currently in the first stage of the Engineering Design Process (EDP), where
 
 
 ### Skills I Have Taken In Consideration
-#### Eye of an Eagle
+### Eye of an Eagle
 When I search up _animation technology_, I obviously won't go through 100 million or more Google results. I immediately disregard any unnecessary results that are either unrelated or don't fit the subject at hand. I skimmed my way through the multitude of results and found ones that are relevant to my searches like ["How Technology Has Transformed Animation: A Look at the Past, Present, and Future"](https://www.prayananimation.com/blog/how-technology-has-transformed-animation-a-look-at-the-past-present-and-future/). This is something that I was more or less looking for. 
 
 ### The Clock doesn't Negotiate with you
